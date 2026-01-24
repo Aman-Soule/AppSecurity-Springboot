@@ -12,7 +12,8 @@
         <h1 class="display-4">Bienvenue sur notre application !</h1>
         <p class="lead">Vous êtes connecté avec succès.</p>
         <hr class="my-4">
-        <p>Utilisateur: <span th:text="${#authentication.name}"></span></p>
+<!--        <p>Utilisateur : <span th:text="${#user.name}"></span></p>-->
+
         <form th:action="@{/logout}" method="post">
             <button type="submit" class="btn btn-danger">Déconnexion</button>
         </form>

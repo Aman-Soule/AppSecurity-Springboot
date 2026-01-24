@@ -1,9 +1,10 @@
 package com.example.appsecurity1.appSec;
 
+import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-@RestController
+@Controller
 public class AppliSecutiry {
 
 //    @GetMapping("/welcome")
@@ -12,7 +13,7 @@ public class AppliSecutiry {
 //    }
     @GetMapping("/")
     public String root() {
-        return "Bienvenu";
+        return "index";
     }
 
     @GetMapping("/home")
