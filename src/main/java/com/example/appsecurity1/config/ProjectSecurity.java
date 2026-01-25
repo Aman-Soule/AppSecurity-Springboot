@@ -15,12 +15,12 @@ public class ProjectSecurity {
     @Bean
     SecurityFilterChain defaultSecurityFilterChain(HttpSecurity http) {
         http.authorizeHttpRequests((requests) -> requests
-                        .requestMatchers("/notifications", "/contacts").permitAll()
-                        .requestMatchers("/balance", "/cards", "/loans", "/myAcount", "/welcome").authenticated())
+                        .requestMatchers("/notifications","/contacts").permitAll()
+                        .requestMatchers("/balance","/cards","/loans","/myAcount","/welcome").authenticated())
 
                 //http.formLogin(Customizer.withDefaults());
 
-                .formLogin(flc -> flc.disable())
+                .formLogin(flc ->flc.disable())
                 .httpBasic(Customizer.withDefaults());
         // http.httpBasic(Customizer.withDefaults());
         return http.build();

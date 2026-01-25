@@ -10,8 +10,4 @@ public class AppliSecutiry {
     public String welcome() {
         return "Hello World! I'm Aman.";
     }
-    @GetMapping("/login-success")
-    public String loginSuccess() {
-        return "Connexion réussie ! Bienvenue Aman.";
-    }
 }
