@@ -1,9 +1,9 @@
-package com.example.appsecurity1.appSec;
+package com.example.appsecurity1.web;
 
-import com.example.appsecurity1.AppSecurity1Application;
-import org.springframework.boot.SpringApplication;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
 
+@RestController
 public class Notification {
 
     @GetMapping("/notifications")
